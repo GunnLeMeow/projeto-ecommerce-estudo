@@ -1,0 +1,126 @@
+.site-header {
+    background-color: aqua;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translate(-50%);
+    width: 1260px;
+    border-radius: 15px;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.255rem 1.25rem;
+    background-color: #ffff;
+
+}
+
+.logo img {
+    height: 48px;
+}
+
+.nav-center ul {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-center,
+.nav-direita {
+    font-size: 1.25rem;
+}
+
+.nav-center a:hover,
+.nav-direita a:hover {
+    color: #7c3aed;
+}
+
+.nav-direita ul {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.nav-direita img {
+    height: 20px;
+}
+
+.nav-direita a:hover img {
+    opacity: 0.7;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width:1280px) {
+    .site-header {
+        width: calc(100% - 40px);
+    }
+
+    .menu-icon {
+        display: block;
+        z-index: 999
+    }
+
+    .nav-container {
+        position: fixed;
+        top: 0;
+        width: 200px;
+        flex-direction: column;
+        padding: 80px 20px 20px;
+        background-color: #ffff;
+        gap: 2rem;
+        transition: right 0.3s ease;
+        align-items: flex-start;
+        right: -100%;
+    }
+
+    .nav-center,
+    .nav-direita {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-center li,
+    .nav-direita li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-center ul,
+    .nav-direita ul {
+        flex-direction: column;
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    .nav-center ul,
+    .nav-direita ul {
+        width: 100%;
+    }
+
+    .nav-center a,
+    .nav-direita a {
+        width: 100%;
+        border-bottom: 1px solid #eeeeee;
+        padding: 0.3rem 0;
+        font-size: 1rem;
+    }
+
+    .menu-toggle:checked ~ .nav-container{
+        right: 0;
+    }
+}

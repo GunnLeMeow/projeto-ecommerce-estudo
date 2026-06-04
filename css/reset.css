@@ -1,0 +1,101 @@
+/* Box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Remove margens padrão */
+* {
+    margin: 0;
+}
+
+/* Melhor comportamento de rolagem */
+html:focus-within {
+    scroll-behavior: smooth;
+}
+
+/* Altura mínima da página */
+body {
+    min-height: 100vh;
+    text-rendering: optimizeSpeed;
+    line-height: 1.5;
+}
+
+/* Melhor tratamento para listas */
+ul[role='list'],
+ol[role='list'] {
+    list-style: none;
+}
+
+/* Elementos de mídia responsivos */
+img,
+picture,
+svg,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+}
+
+/* Herdar fontes em formulários */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Evitar overflow de textos */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* Melhor quebra de linha para títulos */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/* Melhor legibilidade para parágrafos */
+p {
+    text-wrap: pretty;
+}
+
+/* Remover animações para quem prefere */
+@media (prefers-reduced-motion: reduce) {
+    html:focus-within {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
